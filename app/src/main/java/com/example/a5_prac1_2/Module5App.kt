@@ -37,12 +37,14 @@ fun Module5App() {
         ) {
             Button(onClick = { currentTask = 1 }) { Text("1") }
             Button(onClick = { currentTask = 2 }) { Text("2") }
+            Button(onClick = { currentTask = 3 }) { Text("3") }
         }
 
         Surface(modifier = Modifier.fillMaxSize()) {
             when (currentTask) {
                 1 -> DiaryApp()
                 2 -> PhotoGalleryApp()
+                3 -> PhotoExportGalleryApp()
             }
         }
     }
